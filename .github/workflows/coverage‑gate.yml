@@ -24,5 +24,4 @@ jobs:
 
       - name: Run tests with coverage enforcement
         run: |
-          pytest --cov=calculator --cov-fail-under=100
-            test_calculator.py
+          pytest --cov=calculator --cov-fail-under=100 test_calculator.py
